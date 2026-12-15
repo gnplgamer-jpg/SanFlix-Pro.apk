@@ -20,7 +20,7 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          rm -rf node_modules package-lock.json
+       yarn cash clean       rm -rf node_modules package-lock.json
           yarn install
           yarn add react-is
 
